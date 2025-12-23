@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>초등학생 타워 디펜스</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas"></canvas>
+        <div id="gameOverlay">
+            <div id="gameOverScreen" class="hidden">
+                <h2 id="gameOverTitle">게임 오버</h2>
+                <p id="gameOverMessage"></p>
+                <div id="rankingSection" class="ranking-section">
+                    <h3>🏆 랭킹</h3>
+                    <div id="rankingList" class="ranking-list"></div>
+                </div>
+                <div class="button-group">
+                    <button id="restartButton">다시 시작</button>
+                    <button id="showRankingButton">전체 랭킹 보기</button>
+                </div>
+            </div>
+            <div id="rankingModal" class="ranking-modal hidden">
+                <div class="ranking-modal-content">
+                    <h2>🏆 전체 랭킹</h2>
+                    <div id="fullRankingList" class="full-ranking-list"></div>
+                    <button id="closeRankingButton">닫기</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Firebase SDK (선택사항) -->
+    <!-- <script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-database.js"></script> -->
+    <script src="config.js"></script>
+    <script src="imageLoader.js"></script>
+    <script src="projectile.js"></script>
+    <script src="monster.js"></script>
+    <script src="tower.js"></script>
+    <script src="ranking.js"></script>
+    <script src="ui.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
+
